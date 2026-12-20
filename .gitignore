@@ -21,6 +21,9 @@ mobile/ios/build/
 *.aab
 *.hprof
 *.keystore
+*.jks
+keystore.properties
+mobile/android/keystore.properties
 !mobile/android/app/debug.keystore
 
 # Temporary files
