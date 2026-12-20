@@ -1,0 +1,16 @@
+{
+  "name": "payment-activity-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PayTrack - Payment Activity Tracker (React Native CLI + Node.js/Express TypeScript)",
+  "scripts": {
+    "backend:dev": "npm --prefix backend run dev",
+    "backend:build": "npm --prefix backend run build",
+    "backend:start": "npm --prefix backend run start",
+    "backend:test": "npm --prefix backend run test",
+    "mobile:start": "npm --prefix mobile run start",
+    "mobile:android": "npm --prefix mobile run android",
+    "mobile:typecheck": "npm --prefix mobile run typecheck",
+    "mobile:test": "npm --prefix mobile run test"
+  }
+}
